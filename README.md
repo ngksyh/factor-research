@@ -130,9 +130,9 @@ Initially I ran tests on the following Factors: **Momentum with 12mo Lookback Wi
 
 ### Momentum 12m skip1
 
-![Quintile Returns](results/Momentum_12m_skip1/Momentum_12m_skip1_quintile_returns.png)
-![IC Series](results/Momentum_12m_skip1/Momentum_12m_skip1_ic_series.png)
-![IC Decay](results/Momentum_12m_skip1/Momentum_12m_skip1_ic_decay.png)
+![Quintile Returns](results/momentum_12m_skip1/Momentum_12m_skip1_quintile_returns.png)
+![IC Series](results/momentum_12m_skip1/Momentum_12m_skip1_ic_series.png)
+![IC Decay](results/momentum_12m_skip1/Momentum_12m_skip1_ic_decay.png)
  
  In a later time I further ran two tests with different lookback periods to see whether momentum factor would be more 
  significant with previously described time changes, and the result was positive. **Momentum 6m skip1** and **Momentum 
@@ -146,15 +146,15 @@ Initially I ran tests on the following Factors: **Momentum with 12mo Lookback Wi
 
 ### Momentum 6m skip1
 
-![Quintile Returns](results/Momentum_6m_skip1/Momentum_6m_skip1_quintile_returns.png)
-![IC Series](results/Momentum_6m_skip1/Momentum_6m_skip1_ic_series.png)
-![IC Decay](results/Momentum_6m_skip1/Momentum_6m_skip1_ic_decay.png)
+![Quintile Returns](results/momentum_6m_skip1/Momentum_6m_skip1_quintile_returns.png)
+![IC Series](results/momentum_6m_skip1/Momentum_6m_skip1_ic_series.png)
+![IC Decay](results/momentum_6m_skip1/Momentum_6m_skip1_ic_decay.png)
 
 ### Momentum 3m skip4
 
-![Quintile Returns](results/Momentum_3m_skip4/Momentum_3m_skip4_quintile_returns.png)
-![IC Series](results/Momentum_3m_skip4/Momentum_3m_skip4_ic_series.png)
-![IC Decay](results/Momentum_3m_skip4/Momentum_3m_skip4_ic_decay.png)
+![Quintile Returns](results/momentum_3m_skip4/Momentum_3m_skip4_quintile_returns.png)
+![IC Series](results/momentum_3m_skip4/Momentum_3m_skip4_ic_series.png)
+![IC Decay](results/momentum_3m_skip4/Momentum_3m_skip4_ic_decay.png)
 
  2.**Reversal 1m** Reversal observed a higher but still mild predictive signal. The data in particular shows a relatively strong 
  indication that around 2019-2020 the reversal signal became stronger, which can be caused by bounce-back of market after COVID 
@@ -163,9 +163,9 @@ Initially I ran tests on the following Factors: **Momentum with 12mo Lookback Wi
 
 ### Reversal 1m
 
-![Quintile Returns](results/Reversal_1m/MReversal_1m_quintile_returns.png)
-![IC Series](results/Reversal_1m/Reversal_1m_ic_series.png)
-![IC Decay](results/Reversal_1m/Reversal_1m_ic_decay.png)
+![Quintile Returns](results/reversal_1m/Reversal_1m_quintile_returns.png)
+![IC Series](results/reversal_1m/Reversal_1m_ic_series.png)
+![IC Decay](results/reversal_1m/Reversal_1m_ic_decay.png)
 
  3.**Low Vol 12m** Volatility observed strongest signal amongst all three, although in the opposite direction as traditionally 
  potrayed, especially after 2020, the signal indicates that the lower the score(negative, hence higher volatility), the 
@@ -175,9 +175,9 @@ Initially I ran tests on the following Factors: **Momentum with 12mo Lookback Wi
 
 ### Low Vol 12m
 
-![Quintile Returns](results/LowVol_12m/LowVol_12m_quintile_returns.png)
-![IC Series](results/LowVol_12m/LowVol_12m_ic_series.png)
-![IC Decay](results/LowVol_12m/LowVol_12m_ic_decay.png)
+![Quintile Returns](results/lowvol_12m/LowVol_12m_quintile_returns.png)
+![IC Series](results/lowvol_12m/LowVol_12m_ic_series.png)
+![IC Decay](results/lowvol_12m/LowVol_12m_ic_decay.png)
 
 To assess whether Magnificent 7 concentration drove results, factors were re-run excluding these tickers. But the 
 difference between results was insignificant, which could also be caused by the standardization we did to dataset.
