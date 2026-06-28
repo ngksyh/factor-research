@@ -1,0 +1,8 @@
+test.py
+.idea/
+__pycache__/
+*.pyc
+*.ipynb
+data/cache/
+*.parquet
+*.csv
